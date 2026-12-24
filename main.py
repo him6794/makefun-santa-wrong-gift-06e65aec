@@ -1,8 +1,8 @@
 import os
 
 MESSAGE = (
-    "The elves put the wrong label on it, but honestly? This one fits you "
-    "better than the one I planned. Consider it an upgrade."
+    "Ho ho ho \u2014 the elves addressed it to the house next door, but I read "
+    "your list, kid. This one is better anyway. Consider it a bonus."
 )
 
 def main():
